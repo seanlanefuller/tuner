@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Live Audio Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Live Audio Analyzer</h1>
+        <button id="startBtn">Start Microphone</button>
+    </header>
+
+    <main>
+        <section class="visuals">
+            <canvas id="waveform"></canvas>
+            <canvas id="spectrum"></canvas>
+            <canvas id="tuner"></canvas>
+        </section>
+
+        <section class="pitch">
+            <div class="note">
+                <span id="note">—</span>
+                <span id="octave"></span>
+            </div>
+            <div class="frequency">
+                <span id="freq">0.00</span> Hz
+            </div>
+            <div class="cents">
+                <span id="cents">0</span> cents
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
